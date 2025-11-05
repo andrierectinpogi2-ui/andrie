@@ -1,0 +1,121 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif ;
+}
+
+body {
+    background-color: #333;
+}
+
+.header {
+    width: 75%;
+    text-align: center;
+    margin: auto;
+}
+.header h2 {
+    padding-top: 15px;
+    font-size: 30px;
+    color: #c9c9c9;
+    padding-bottom: -20px;
+}
+
+.header p {
+    padding-top: 10px;
+    color: #adaca2;
+}
+.section {
+    width: 75%;
+    margin: 70px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-gap: 25px;
+}
+
+.card {
+    background-color: #333;
+    box-shadow: 0px 4px 8px 0px rgba(0,0,0,0.4);
+}
+
+.image-section {
+    min-height: 300px;
+}
+
+.card .img-one {
+    background-image: url(one.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.card .img-two {
+    background-image: url(two.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.card .img-three {
+    background-image: url(three.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+
+.card .img-four {
+    background-image: url(four.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.card .img-five {
+    background-image: url(five\ \(1\).jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.card .img-six {
+    background-image: url(six.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+
+.content {
+    text-align: center;
+    padding: 20px 15px;
+}
+
+.content h2 {
+    letter-spacing: 2px;
+    color: #c9c9c9;
+}
+
+.content p {
+    font-size: 14px;
+    color: #887777;
+    margin: 15px 0px;
+}
+
+.content a {
+    font-family: sans-serif;
+    text-decoration: none;
+    font-size: 16px;
+    color: #222;
+    letter-spacing: 2px;
+    display: inline-block;
+    background-color: #d6c954;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 20px; 
+}
+
+.content a:hover {
+    background-color: #87803d;
+    transition: 1s ease;
+}
